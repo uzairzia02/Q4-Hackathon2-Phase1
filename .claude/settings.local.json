@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch --all --prune)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/setup-plan.ps1\" -Json)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json -RequireTasks -IncludeTasks)",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(pip install pytest)",
+      "Bash(python -m unittest discover -s tests/ -v)",
+      "Bash(python -m unittest tests.unit.test_task -v)",
+      "Bash(python -m unittest tests.unit.test_task_service -v)",
+      "Bash(python -m unittest tests.integration.test_cli -v)",
+      "Bash(python -m src.todo_app)",
+      "Bash(timeout 5s python -m src.todo_app)",
+      "Bash(python demo.py)",
+      "Bash(git remote add origin https://github.com/uzairzia02/Q4-Hackathon2-Phase1.git)",
+      "Bash(git add .)"
+    ]
+  }
+}

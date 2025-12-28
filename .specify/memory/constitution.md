@@ -1,55 +1,55 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: N/A → 1.0.0
+- Added sections: All principles and sections as specified
+- Templates requiring updates: N/A (this is the first version)
+- Follow-up TODOs: None
+-->
+# Todo In-Memory Python Console App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-Driven Development Mandate
+All development must follow the Spec-Kit Plus workflow with formal specifications before implementation; Every code change must be driven by an approved specification task; This ensures traceability, quality, and prevents feature creep.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### In-Memory Storage Constraint
+Phase I strictly limits data persistence to in-memory only; No file-based, database, or external storage implementations allowed; All tasks are ephemeral and reset on application restart; Future phases may extend to persistent storage.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Five-Command Feature Set
+Only five core features must be implemented: Add, View/List, Update, Delete, Mark Complete/Incomplete; No additional features during Phase I; Each command must follow the specified behavior patterns with consistent user experience.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### UV Package Management
+All Python dependencies must be managed using UV; Standardized environment setup required for all contributors; PEP8 compliance and proper docstrings mandatory for all functions; Input validation required at all boundaries.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Interactive User Experience
+Application must provide consistent `todo>` prompt for user interaction; Tasks must display with status indicators [✅] for completed, [⬜] for incomplete; Help and quit commands must be available; Clear, user-friendly error messages required.
 
-### [PRINCIPLE_6_NAME]
+### Quality and Clean Code Standards
+All code must follow PEP8 standards with proper docstrings; Input validation required for all user inputs; Comprehensive error handling for edge cases; Code must be maintainable, readable, and well-documented.
 
+## Technology and Implementation Requirements
 
-[PRINCIPLE__DESCRIPTION]
+- GitHub Repository: https://github.com/uzairzia02/Q4-Hackathon2-Phase1
+- Technology Stack: UV for environment/dependencies, Python, Spec-Kit Plus
+- Task Model: id (int auto-increment), title (str required), description (str optional), completed (bool)
+- Command Examples:
+  - Add: `add "Task Title" "Optional Description"`
+  - View/List: `list` or `view`
+  - Update: `update <id> "New Title" "Optional New Description"`
+  - Delete: `delete <id>`
+  - Mark Complete: `complete <id>` or `incomplete <id>`
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- All changes must be made using the `/sp.` workflow commands
+- Specifications must be created and approved before implementation
+- Tasks must be generated from specifications using Spec-Kit Plus
+- Implementation must follow the red-green-refactor cycle
+- Quality gates: All tests pass, code review completed, specification compliance verified
+- Use of UV for environment and dependency management is mandatory
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs all development activities for the Todo In-Memory Python Console App Phase I project. All contributors must adhere to these principles. Amendments to this constitution require explicit approval and documentation of the changes. All pull requests and code reviews must verify compliance with these principles before approval.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-28 | **Last Amended**: 2025-12-28
